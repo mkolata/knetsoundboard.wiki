@@ -1,0 +1,11 @@
+# Team Roles
+- [@AndreasMReumschuessel](https://github.com/AndreasMReumschuessel)
+   - Agile Master
+   - Product Owner
+   - Fullstack Engineer
+- [@mkolata](https://github.com/mkolata)
+   - Support Guy
+   - Product Owner
+   - Fullstack Engineer
+- [@ZerNora](https://github.com/ZerNora)
+   - Junior Frontend Engineer
